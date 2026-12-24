@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Sax Barbershop | Upplands Väsby</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .serif { font-family: 'Playfair Display', serif; }
+    .gold { color: #d4af37; }
+    .bg-gold { background-color: #d4af37; }
+    .hover-lift { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .hover-lift:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+    .fade-in { animation: fadeIn 1s ease-out forwards; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    .skeleton { background: linear-gradient(90deg, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%); background-size: 200% 100%; animation: loading 1.5s infinite; }
+    @keyframes loading { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+  </style>
+</head>
+<body class="bg-black text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="serif text-2xl tracking-wider gold">GOLDEN SAX</div>
+      <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest">
+        <a href="#tjänster" class="hover:text-[#d4af37] transition">Tjänster</a>
+        <a href="#om" class="hover:text-[#d4af37] transition">Om oss</a>
+        <a href="#kontakt" class="hover:text-[#d4af37] transition">Kontakt</a>
+      </div>
+      <a href="#kontakt" class="bg-gold text-black px-6 py-2 text-sm font-semibold uppercase tracking-wider hover:bg-white transition">Boka tid</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2000&q=80" alt="Barbershop" class="w-full h-full object-cover opacity-40">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black"></div>
+    </div>
+    <div class="relative z-10 text-center px-6 fade-in">
+      <p class="uppercase tracking-[0.3em] text-sm gold mb-4">Upplands Väsby</p>
+      <h1 class="serif text-6xl md:text-8xl mb-6">Golden Sax</h1>
+      <p class="text-xl md:text-2xl font-light max-w-2xl mx-auto mb-10 text-gray-300">Professionella herrklippningar i en modern och avslappnad miljö.</p>
+      <a href="#tjänster" class="inline-block border-2 border-gold text-gold px-10 py-4 uppercase tracking-widest hover:bg-gold hover:text-black transition duration-300">Se våra tjänster</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="tjänster" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="serif text-5xl text-center mb-16">Våra tjänster</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-900 p-8 rounded-2xl hover-lift border border-white/5">
+          <div class="text-4xl gold mb-4"><i class="fas fa-cut"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">Klassisk klippning</h3>
+          <p class="text-gray-400 mb-4">Precision och stil. Från 350 kr.</p>
+          <p class="text-sm text-gray-500">45 min</p>
+        </div>
+        <div class="bg-zinc-900 p-8 rounded-2xl hover-lift border border-white/5">
+          <div class="text-4xl gold mb-4"><i class="fas fa-user"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">Fade & Skin fade</h3>
+          <p class="text-gray-400 mb-4">Skarpa linjer och modern look. Från 400 kr.</p>
+          <p class="text-sm text-gray-500">50 min</p>
+        </div>
+        <div class="bg-zinc-900 p-8 rounded-2xl hover-lift border border-white/5">
+          <div class="text-4xl gold mb-4"><i class="fas fa-razor"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">Skägg & rakning</h3>
+          <p class="text-gray-400 mb-4">Klassisk rakning med varm handduk. Från 300 kr.</p>
+          <p class="text-sm text-gray-500">30 min</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="om" class="py-24 bg-zinc-950">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+      <div>
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=80" alt="Barber at work" class="rounded-2xl shadow-2xl hover-lift">
+      </div>
+      <div>
+        <h2 class="serif text-5xl mb-6">Mer än bara en klippning</h2>
+        <p class="text-gray-300 text-lg leading-relaxed mb-6">Hos Golden Sax får du en personlig upplevelse i hjärtat av Upplands Väsby. Vi kombinerar klassiskt hantverk med modern stil.</p>
+        <p class="text-gray-400">4,6 ★ baserat på 95 recensioner</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="kontakt" class="py-24 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="serif text-5xl mb-8">Besök oss</h2>
+      <p class="text-xl mb-2">Dragonvägen 33, 194 33 Upplands Väsby</p>
+      <p class="text-xl mb-8 gold">08-408 017 20</p>
+      <a href="tel:0840801720" class="inline-block bg-gold text-black px-12 py-4 text-lg font-semibold uppercase tracking-wider hover:bg-white transition">Ring och boka</a>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 py-8 text-center text-gray-500 text-sm">
+    <p>Golden Sax Barbershop · Upplands Väsby</p>
+    <p class="mt-2 text-xs">Demo skapad av Iliamo</p>
+  </footer>
+
+</body>
+</html>
